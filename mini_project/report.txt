@@ -1,0 +1,28 @@
+STUDENT PERFORMANCE REPORT
+----------------------------------------
+
+Total Students: 5
+
+Class Average per Subject:
+Math: 83.50
+Physics: 77.60
+Chemistry: 83.15
+Biology: 83.40
+
+Overall Class Average: 81.91
+
+Top 3 Students:
+Carol White - 91.25
+Alice Johnson - 88.75
+Kans - 79.56
+
+Students Scoring Above 90 in Any Subject:
+Alice Johnson
+Carol White
+Kans
+
+Subject-wise Highest & Lowest Scores:
+Math - Highest: 92.5, Lowest: 70.0
+Physics - Highest: 90.0, Lowest: 60.0
+Chemistry - Highest: 95.0, Lowest: 72.0
+Biology - Highest: 92.0, Lowest: 75.0
